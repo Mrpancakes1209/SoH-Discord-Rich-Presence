@@ -3,9 +3,10 @@
 
 <p align="center">
   <a href="https://discord.com" target="_blank">
-    <img src="logo.png" alt="Join Harbour Masters Discord" width="150"/>
+    <img src="logo.png" alt="Join Harbour Masters Discord" width="280"/>
   </a>
 </p>
+
 
 
 # SoH-Discord-Rich-Presence
