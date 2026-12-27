@@ -1,3 +1,11 @@
+# Ship of Harkinian - Discord Rich Presence
+
+![Python](https://shields.io)
+![Windows](https://shields.io)
+![Discord](https://shields.io)
+![License](https://shields.io)
+
+
 # SoH-Discord-Rich-Presence
 Simple Discord Rich Presence script for Ship of Harkinian (Ocarina of Time PC Port)
 # Ship of Harkinian - Discord Rich Presence
