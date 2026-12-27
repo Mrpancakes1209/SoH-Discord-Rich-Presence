@@ -1,9 +1,9 @@
 # Ship of Harkinian - Discord Rich Presence
 
-![Python](https://shields.io)
-![Windows](https://shields.io)
-![Discord](https://shields.io)
-![License](https://shields.io)
+# Ship of Harkinian - Discord Rich Presence
+
+[![Join Harbour Masters Discord](https://shields.io)](https://discord.com/invite/harbourmasters)
+
 
 
 # SoH-Discord-Rich-Presence
