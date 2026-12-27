@@ -1,6 +1,13 @@
 
 # Ship of Harkinian - Discord Rich Presence
 
+<p align="center">
+  <a href="https://discord.com" target="_blank">
+    <img src="logo.png" alt="Join Harbour Masters Discord" width="150"/>
+  </a>
+</p>
+
+
 # SoH-Discord-Rich-Presence
 Simple Discord Rich Presence script for Ship of Harkinian (Ocarina of Time PC Port)
 # Ship of Harkinian - Discord Rich Presence
