@@ -1,10 +1,5 @@
-# Ship of Harkinian - Discord Rich Presence
 
 # Ship of Harkinian - Discord Rich Presence
-
-[![Join Harbour Masters Discord](https://shields.io)](https://discord.com/invite/harbourmasters)
-
-
 
 # SoH-Discord-Rich-Presence
 Simple Discord Rich Presence script for Ship of Harkinian (Ocarina of Time PC Port)
