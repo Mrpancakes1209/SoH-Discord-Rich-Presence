@@ -1,10 +1,6 @@
 
 # Ship of Harkinian - Discord Rich Presence
 
-![Python](https://www.python.org/)
-![Discord](https://discord.gg/harbourmasters)
-![Game](https://www.shipofharkinian.com/)
-
 <p align="center">
   <a href="https://www.shipofharkinian.com/">
     <img src="logo.png" alt="Join Harbour Masters Discord" width="350"/>
