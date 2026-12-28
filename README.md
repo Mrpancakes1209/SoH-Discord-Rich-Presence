@@ -2,7 +2,7 @@
 # Ship of Harkinian - Discord Rich Presence
 
 <p align="center">
-  <a href="https://discord.gg/harbourmasters">
+  <a href="https://www.shipofharkinian.com/">
     <img src="logo.png" alt="Join Harbour Masters Discord" width="350"/>
   </a>
 </p>
