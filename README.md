@@ -1,6 +1,12 @@
 
 # Ship of Harkinian - Discord Rich Presence
 
+![Python](https://shields.io)
+![Discord](https://shields.io)
+![Game](https://shields.io)
+![Stars](https://shields.io)
+
+
 <p align="center">
   <a href="https://www.shipofharkinian.com/">
     <img src="logo.png" alt="Join Harbour Masters Discord" width="350"/>
