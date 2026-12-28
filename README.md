@@ -24,3 +24,11 @@ Un script ligero en Python que detecta automáticamente cuando abres **Ship of H
    pip install pypresence psutil
    ```
 3. Download `soh_discord.py` and run it while Discord and Ship of Harkinian (`soh.exe`) are open. *(Tip: Rename it to `soh_discord.pyw` to run it without the console window).*
+
+## Vista previa / Preview
+
+### Ejemplo 1
+<img src="a.png" alt="Ejemplo A" width="535">
+
+### Ejemplo 2
+<img src="b.png" alt="Ejemplo B" width="535">
